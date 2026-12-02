@@ -2,7 +2,7 @@
 
 A curated, maintained map of research on comics in computer vision, language and graphics: manga, manhwa, manhua, webtoons, bandes dessinées, comic strips, graphic novels and single-panel cartoons. It covers how models read, search, translate, describe, create and reason about them, and the datasets, benchmarks and tools behind that work. It lists work from top venues and their workshops, the datasets the field builds on, and the newest preprints ([inclusion rule](#inclusion-rule)).
 
-**119 papers** in 17 sections, 30 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
+**118 papers** in 17 sections, 29 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
 
 ## Contents
 
@@ -21,7 +21,7 @@ A curated, maintained map of research on comics in computer vision, language and
 - [Animation, sound and motion comics](#animation-sound-and-motion-comics) (5)
 - [Comics as a probe for models](#comics-as-a-probe-for-models) (1)
 - [Computational comics studies](#computational-comics-studies) (4)
-- [Comics in HCI, education and data storytelling](#comics-in-hci-education-and-data-storytelling) (9)
+- [Comics in HCI, education and data storytelling](#comics-in-hci-education-and-data-storytelling) (8)
 - [Adjacent: story visualization](#adjacent-story-visualization) (7)
 - [Tools and models](#tools-and-models)
 - [Workshops and competitions](#workshops-and-competitions)
@@ -245,7 +245,6 @@ Comics as an interface, a teaching tool and a form for explaining data, and tool
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
 | 2026 | arXiv | Drawing the Line: Where AI Guidance and Human Creativity Meet in Emotion-Driven Comic Storyboarding | [arXiv](https://arxiv.org/abs/2610.09155) |
-| 2026 | arXiv | Onomatopoeia Cursor: Verbal Mirroring of Mouse Movement with Comic-Style Lettering | [arXiv](https://arxiv.org/abs/2609.13184) |
 | 2025 | TVCG | DG Comics: Semi-Automatically Authoring Graph Comics for Dynamic Graphs | [paper](https://doi.org/10.1109/tvcg.2024.3456340) · [arXiv](https://arxiv.org/abs/2408.04874) |
 | 2025 | NeurIPS Creative AI | Panel-by-Panel Souls: A Performative Workflow for Expressive Faces in AI-Assisted Manga Creation | [paper](https://papers.neurips.cc/paper_files/paper/2025/hash/a3386597cce5ce1b2fe0f5c5c5a531db-Abstract-Creative_AI_Track.html) · [arXiv](https://arxiv.org/abs/2511.16038) |
 | 2023 | TVCG | ChartStory: Automated Partitioning, Layout, and Captioning of Charts into Comic-Style Narratives | [paper](https://doi.org/10.1109/tvcg.2021.3114211) · [arXiv](https://arxiv.org/abs/2103.03996) |

@@ -5,6 +5,13 @@
 # Fields: kind (industry | research | sponsored), title, note (one sentence), source (who published it), date (YYYY-MM-DD),
 # url (https). A sponsored item also names its sponsor and is shown first, marked "Sponsored". build.py checks every field.
 - kind: industry
+  title: WEBTOON Entertainment’s NAVER WEBTOON AI Recommendation Research Selected for ACM RecSYS 2026, Alongside Research from Netflix, Amazon, and Spotify
+  note: In-house recommendation model helped more readers find and stay with series they love, lifting content clicks 16.2% and paid-episode reach 13.4% in a month-long live test, and now powers personalized
+    recommendations in…
+  source: WEBTOON Entertainment
+  date: '2026-11-23'
+  url: https://about.webtoon.com/press-release/262
+- kind: industry
   title: Getbackers Manga Gets Comic Anime From AI Platform MangaNow Studio
   note: Fans were also concerned about the manga’s original artist apparently not being aware of the project’s existence until a week prior to its announcement.
   source: Anime News Network

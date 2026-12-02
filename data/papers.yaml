@@ -377,13 +377,6 @@
   category: hci
   arxiv: '2610.09155'
   date: '2026-10-06'
-- title: 'Onomatopoeia Cursor: Verbal Mirroring of Mouse Movement with Comic-Style Lettering'
-  authors: Yoichi Ochiai et al.
-  year: 2026
-  venue: arXiv
-  category: hci
-  arxiv: '2609.13184'
-  date: '2026-07-31'
 - title: 'DG Comics: Semi-Automatically Authoring Graph Comics for Dynamic Graphs'
   authors: Joohee Kim et al.
   year: 2025
@@ -607,8 +600,8 @@
   category: surveys
   arxiv: '2409.09502'
   date: '2024-09-14'
-  citations: 19
-  citations_source: OpenAlex W4403667441, 2026-11-18
+  citations: 21
+  citations_source: Semantic Scholar or OpenAlex, 2026-12-02
 - title: Computational Approaches to Comics Analysis
   authors: Jochen Laubrock et al.
   year: 2019

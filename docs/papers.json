@@ -177,15 +177,6 @@
    "arxiv": "2603.16359"
   },
   {
-   "title": "Onomatopoeia Cursor: Verbal Mirroring of Mouse Movement with Comic-Style Lettering",
-   "authors": "Yoichi Ochiai et al.",
-   "year": 2026,
-   "venue": "arXiv",
-   "category": "hci",
-   "arxiv": "2609.13184",
-   "date": "2026-07-31"
-  },
-  {
    "title": "Re:Cognize -- A Framework For Open-Set Comic Character Re-Identification",
    "authors": "Aaditya Baranwal et al.",
    "year": 2026,
@@ -458,8 +449,8 @@
    "category": "surveys",
    "arxiv": "2409.09502",
    "date": "2024-09-14",
-   "citations": 19,
-   "citations_source": "OpenAlex W4403667441, 2026-11-18"
+   "citations": 21,
+   "citations_source": "Semantic Scholar or OpenAlex, 2026-12-02"
   },
   {
    "title": "Shading-Guided Manga Screening from Reference",
@@ -1256,6 +1247,14 @@
   }
  ],
  "news": [
+  {
+   "kind": "industry",
+   "title": "WEBTOON Entertainment’s NAVER WEBTOON AI Recommendation Research Selected for ACM RecSYS 2026, Alongside Research from Netflix, Amazon, and Spotify",
+   "note": "In-house recommendation model helped more readers find and stay with series they love, lifting content clicks 16.2% and paid-episode reach 13.4% in a month-long live test, and now powers personalized recommendations in…",
+   "source": "WEBTOON Entertainment",
+   "date": "2026-11-23",
+   "url": "https://about.webtoon.com/press-release/262"
+  },
   {
    "kind": "industry",
    "title": "Getbackers Manga Gets Comic Anime From AI Platform MangaNow Studio",

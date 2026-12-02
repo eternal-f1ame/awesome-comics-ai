@@ -392,6 +392,14 @@
   paper: https://doi.org/10.1007/978-3-032-37979-5_31
   arxiv: '2609.21141'
   reason: EC-TEL is not ranked by CORE
+- title: 'Onomatopoeia Cursor: Verbal Mirroring of Mouse Movement with Comic-Style Lettering'
+  authors: Yoichi Ochiai et al.
+  year: 2026
+  venue: arXiv
+  category: hci
+  arxiv: '2609.13184'
+  date: '2026-07-31'
+  reason: arXiv preprint from 2026-07-31, older than 4 months and not published at a qualifying venue
 - title: 'Comparing Human and AI Performance in Visual Storytelling through Creation of Comic Strips: A Case Study'
   authors: Uğur Önal et al.
   year: 2025
