@@ -277,6 +277,7 @@ Generating consistent image sequences from stories, the line of work that comic 
 | comic-text-detector | Text detection and segmentation for manga and comics. | [code](https://github.com/dmMaze/comic-text-detector) |
 | BallonsTranslator | Computer-aided comic and manga translation with machine translation and image and text editing. | [code](https://github.com/dmMaze/BallonsTranslator) |
 | manga-image-translator | Detects, translates and re-letters the text in manga and other images. | [code](https://github.com/zyddnys/manga-image-translator) |
+| Bubble Translate | A browser extension that translates the manga page on screen with a vision-language model and letters the text back into its own balloons; it numbers the balloons it detects, so the model only says which line goes in which balloon. | [code](https://github.com/Huuuuung/bubble-translate) |
 | Kumiko | Cuts comic pages into panels and orders them for reading. | [code](https://github.com/njean42/kumiko) |
 | manga109api | A Python API for reading the Manga109 annotations. | [code](https://github.com/manga109/manga109api) |
 | Manga109 public annotations | Additional annotations of Manga109 released by the community, such as onomatopoeia and dialogue. | [code](https://github.com/manga109/public-annotations) |
