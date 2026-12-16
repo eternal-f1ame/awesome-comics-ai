@@ -297,13 +297,6 @@
   category: datasets
   paper: https://doi.org/10.1109/mmul.2020.2987895
   arxiv: '2005.04425'
-- title: Investigating Social Bias in Narrative Image Generation
-  authors: Junyeong Park et al.
-  year: 2026
-  venue: arXiv
-  category: generation
-  arxiv: '2608.01780'
-  date: '2026-08-03'
 - title: 'MangaFlow: An End-to-End Agentic Framework for Controllable Story to Manga Generation'
   authors: Muyao Wang et al.
   year: 2026
@@ -429,6 +422,13 @@
   venue: NeurIPS
   category: identity
   arxiv: '2609.34032'
+- title: 'Where They Appear Tells Who They Are: Book-Level Character Clustering in Manga'
+  authors: Siyuan Feng et al.
+  year: 2026
+  venue: arXiv
+  category: identity
+  arxiv: '2611.35895'
+  date: '2026-11-26'
 - title: Zero-Shot Character Identification and Speaker Prediction in Comics via Iterative Multimodal Fusion
   authors: Yingxuan Li et al.
   year: 2024
@@ -600,8 +600,8 @@
   category: surveys
   arxiv: '2409.09502'
   date: '2024-09-14'
-  citations: 21
-  citations_source: Semantic Scholar or OpenAlex, 2026-12-02
+  citations: 23
+  citations_source: Semantic Scholar or OpenAlex, 2026-12-16
 - title: Computational Approaches to Comics Analysis
   authors: Jochen Laubrock et al.
   year: 2019
@@ -694,6 +694,13 @@
   venue: EACL
   category: vlm
   paper: https://doi.org/10.18653/v1/2026.eacl-long.205
+- title: 'Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding'
+  authors: Yingxuan Li et al.
+  year: 2026
+  venue: arXiv
+  category: vlm
+  arxiv: '2611.34006'
+  date: '2026-11-25'
 - title: 'MangaVQA and MangaLMM: A Benchmark and Specialized Model for Multimodal Manga Understanding'
   authors: Jeonghun Baek et al.
   year: 2026

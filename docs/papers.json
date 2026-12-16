@@ -105,13 +105,13 @@
    "date": "2026-10-06"
   },
   {
-   "title": "Investigating Social Bias in Narrative Image Generation",
-   "authors": "Junyeong Park et al.",
+   "title": "Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding",
+   "authors": "Yingxuan Li et al.",
    "year": 2026,
    "venue": "arXiv",
-   "category": "generation",
-   "arxiv": "2608.01780",
-   "date": "2026-08-03"
+   "category": "vlm",
+   "arxiv": "2611.34006",
+   "date": "2026-11-25"
   },
   {
    "title": "Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding",
@@ -211,6 +211,15 @@
    "category": "studies",
    "arxiv": "2610.13840",
    "date": "2026-10-09"
+  },
+  {
+   "title": "Where They Appear Tells Who They Are: Book-Level Character Clustering in Manga",
+   "authors": "Siyuan Feng et al.",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "identity",
+   "arxiv": "2611.35895",
+   "date": "2026-11-26"
   },
   {
    "title": "Advancing Manga Analysis: Comprehensive Segmentation Annotations for the Manga109 Dataset",
@@ -449,8 +458,8 @@
    "category": "surveys",
    "arxiv": "2409.09502",
    "date": "2024-09-14",
-   "citations": 21,
-   "citations_source": "Semantic Scholar or OpenAlex, 2026-12-02"
+   "citations": 23,
+   "citations_source": "Semantic Scholar or OpenAlex, 2026-12-16"
   },
   {
    "title": "Shading-Guided Manga Screening from Reference",
@@ -1133,7 +1142,7 @@
   "meta": {
    "repo": "https://github.com/eternal-f1ame/awesome-comics-ai",
    "site_url": "https://sochastic.me/awesome-comics-ai/",
-   "updated": "2026-11-20"
+   "updated": "2026-12-16"
   },
   "tools": [
    {

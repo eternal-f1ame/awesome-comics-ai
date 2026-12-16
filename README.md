@@ -2,20 +2,20 @@
 
 A curated, maintained map of research on comics in computer vision, language and graphics: manga, manhwa, manhua, webtoons, bandes dessinées, comic strips, graphic novels and single-panel cartoons. It covers how models read, search, translate, describe, create and reason about them, and the datasets, benchmarks and tools behind that work. It lists work from top venues and their workshops, the datasets the field builds on, and the newest preprints ([inclusion rule](#inclusion-rule)).
 
-**118 papers** in 17 sections, 29 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
+**119 papers** in 17 sections, 30 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
 
 ## Contents
 
 - [Surveys and overviews](#surveys-and-overviews) (3)
 - [Datasets](#datasets) (10)
-- [Understanding and reasoning](#understanding-and-reasoning) (17)
+- [Understanding and reasoning](#understanding-and-reasoning) (18)
 - [Page and panel analysis](#page-and-panel-analysis) (14)
 - [Text, balloons and speakers](#text-balloons-and-speakers) (9)
-- [Character identification](#character-identification) (3)
+- [Character identification](#character-identification) (4)
 - [Retrieval and recommendation](#retrieval-and-recommendation) (5)
 - [Translation and localization](#translation-and-localization) (1)
 - [Accessibility](#accessibility) (1)
-- [Comic and manga generation](#comic-and-manga-generation) (11)
+- [Comic and manga generation](#comic-and-manga-generation) (10)
 - [Colorization, screentones and line art](#colorization-screentones-and-line-art) (14)
 - [Restoration, vectorization and editing](#restoration-vectorization-and-editing) (5)
 - [Animation, sound and motion comics](#animation-sound-and-motion-comics) (5)
@@ -64,6 +64,7 @@ Reading comics with vision-language models and multimodal transformers, includin
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
 | 2026 | EACL | CHROMIC: Chronological Reasoning Across Multi-Panel Comics | [paper](https://doi.org/10.18653/v1/2026.eacl-long.205) |
+| 2026 | arXiv | Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding | [arXiv](https://arxiv.org/abs/2611.34006) |
 | 2026 | Findings of EACL | MangaVQA and MangaLMM: A Benchmark and Specialized Model for Multimodal Manga Understanding | [paper](https://doi.org/10.18653/v1/2026.findings-eacl.284) · [arXiv](https://arxiv.org/abs/2505.20298) |
 | 2026 | Findings of EMNLP | ManGo: Manga Active Narrative Grounding Optimization | [paper](https://doi.org/10.18653/2026.findings-emnlp.753) · [arXiv](https://arxiv.org/abs/2608.29865) |
 | 2026 | Findings of EMNLP | Memes-as-Replies: Can Models Select Humorous Manga Panel Responses? | [paper](https://doi.org/10.18653/2026.findings-emnlp.2076) · [arXiv](https://arxiv.org/abs/2602.15842) |
@@ -125,6 +126,7 @@ Recognizing, re-identifying and clustering characters across panels, pages and c
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
 | 2026 | NeurIPS | Re:Cognize -- A Framework For Open-Set Comic Character Re-Identification | [arXiv](https://arxiv.org/abs/2609.34032) |
+| 2026 | arXiv | Where They Appear Tells Who They Are: Book-Level Character Clustering in Manga | [arXiv](https://arxiv.org/abs/2611.35895) |
 | 2024 | ACM MM | Zero-Shot Character Identification and Speaker Prediction in Comics via Iterative Multimodal Fusion | [paper](https://doi.org/10.1145/3664647.3681659) · [arXiv](https://arxiv.org/abs/2404.13993) |
 | 2021 | ICDAR | Manga-MMTL: Multimodal Multitask Transfer Learning for Manga Character Analysis | [paper](https://doi.org/10.1007/978-3-030-86331-9_27) |
 
@@ -162,7 +164,6 @@ Creating comics from stories, scripts, photographs or videos, with layout, chara
 
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
-| 2026 | arXiv | Investigating Social Bias in Narrative Image Generation | [arXiv](https://arxiv.org/abs/2608.01780) |
 | 2026 | EMNLP | MangaFlow: An End-to-End Agentic Framework for Controllable Story to Manga Generation | [paper](https://doi.org/10.18653/2026.emnlp-main.263) · [arXiv](https://arxiv.org/abs/2605.28173) |
 | 2026 | CHI EA | One Kiss: Emojis as Agents of Genre Flux in Generative Comics | [paper](https://doi.org/10.1145/3772363.3798758) · [arXiv](https://arxiv.org/abs/2603.16359) |
 | 2025 | CVPR | DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation | [paper](https://doi.org/10.1109/cvpr52734.2025.02671) · [arXiv](https://arxiv.org/abs/2412.07589) |

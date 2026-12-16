@@ -242,6 +242,14 @@
   category: creation
   paper: https://doi.org/10.52731/iee.v3.i4.214
   reason: Information Engineering Express is not ranked by CORE
+- title: Investigating Social Bias in Narrative Image Generation
+  authors: Junyeong Park et al.
+  year: 2026
+  venue: arXiv
+  category: generation
+  arxiv: '2608.01780'
+  date: '2026-08-03'
+  reason: arXiv preprint from 2026-08-03, older than 4 months and not published at a qualifying venue
 - title: 'DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models'
   authors: Patrick Kwon et al.
   year: 2025
