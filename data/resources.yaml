@@ -23,6 +23,9 @@ tools:
   - name: manga-image-translator
     what: Detects, translates and re-letters the text in manga and other images.
     url: https://github.com/zyddnys/manga-image-translator
+  - name: Bubble Translate
+    what: A browser extension that translates the manga page on screen with a vision-language model and letters the text back into its own balloons; it numbers the balloons it detects, so the model only says which line goes in which balloon.
+    url: https://github.com/Huuuuung/bubble-translate
   - name: Kumiko
     what: Cuts comic pages into panels and orders them for reading.
     url: https://github.com/njean42/kumiko
