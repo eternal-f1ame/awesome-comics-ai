@@ -275,6 +275,7 @@ Generating consistent image sequences from stories, the line of work that comic 
 | Magi | Detects panels, text and characters on manga pages, clusters characters and writes a chapter transcript with speaker names. | [code](https://github.com/ragavsachdeva/magi) |
 | manga-ocr | Optical character recognition for Japanese manga text, vertical or horizontal, with or without furigana. | [code](https://github.com/kha-white/manga-ocr) |
 | mokuro | Turns manga pages into a browser reader with selectable Japanese text, using manga-ocr. | [code](https://github.com/kha-white/mokuro) |
+| KanaPanel | A manga reader for low vision that uses Gemini to find the panels and read the Japanese text, then shows it as large, spaced kana with an English translation. | [code](https://github.com/elgansayer/KanaPanel) |
 | comic-text-detector | Text detection and segmentation for manga and comics. | [code](https://github.com/dmMaze/comic-text-detector) |
 | BallonsTranslator | Computer-aided comic and manga translation with machine translation and image and text editing. | [code](https://github.com/dmMaze/BallonsTranslator) |
 | manga-image-translator | Detects, translates and re-letters the text in manga and other images. | [code](https://github.com/zyddnys/manga-image-translator) |

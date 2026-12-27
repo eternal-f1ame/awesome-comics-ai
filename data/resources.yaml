@@ -14,6 +14,9 @@ tools:
   - name: mokuro
     what: Turns manga pages into a browser reader with selectable Japanese text, using manga-ocr.
     url: https://github.com/kha-white/mokuro
+  - name: KanaPanel
+    what: A manga reader for low vision that uses Gemini to find the panels and read the Japanese text, then shows it as large, spaced kana with an English translation.
+    url: https://github.com/elgansayer/KanaPanel
   - name: comic-text-detector
     what: Text detection and segmentation for manga and comics.
     url: https://github.com/dmMaze/comic-text-detector
