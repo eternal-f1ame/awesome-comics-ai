@@ -277,6 +277,7 @@ Generating consistent image sequences from stories, the line of work that comic 
 | mokuro | Turns manga pages into a browser reader with selectable Japanese text, using manga-ocr. | [code](https://github.com/kha-white/mokuro) |
 | comic-text-detector | Text detection and segmentation for manga and comics. | [code](https://github.com/dmMaze/comic-text-detector) |
 | BallonsTranslator | Computer-aided comic and manga translation with machine translation and image and text editing. | [code](https://github.com/dmMaze/BallonsTranslator) |
+| Willtoon | A local web app that finds, reads, translates and re-letters comic pages with open models on one graphics card, then opens every line beside its source in an editor. | [code](https://github.com/willtoon-app/willtoon) |
 | manga-image-translator | Detects, translates and re-letters the text in manga and other images. | [code](https://github.com/zyddnys/manga-image-translator) |
 | Kumiko | Cuts comic pages into panels and orders them for reading. | [code](https://github.com/njean42/kumiko) |
 | manga109api | A Python API for reading the Manga109 annotations. | [code](https://github.com/manga109/manga109api) |

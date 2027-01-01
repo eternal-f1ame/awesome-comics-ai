@@ -20,6 +20,9 @@ tools:
   - name: BallonsTranslator
     what: Computer-aided comic and manga translation with machine translation and image and text editing.
     url: https://github.com/dmMaze/BallonsTranslator
+  - name: Willtoon
+    what: A local web app that finds, reads, translates and re-letters comic pages with open models on one graphics card, then opens every line beside its source in an editor.
+    url: https://github.com/willtoon-app/willtoon
   - name: manga-image-translator
     what: Detects, translates and re-letters the text in manga and other images.
     url: https://github.com/zyddnys/manga-image-translator
