@@ -96,6 +96,15 @@
    "paper": "https://doi.org/10.18653/v1/2026.eacl-long.205"
   },
   {
+   "title": "Cloze-Minded: Comics Beyond the Gutter",
+   "authors": "Ioannis Siglidis",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "vlm",
+   "arxiv": "2612.41540",
+   "date": "2026-12-24"
+  },
+  {
    "title": "Drawing the Line: Where AI Guidance and Human Creativity Meet in Emotion-Driven Comic Storyboarding",
    "authors": "Jocelyn Shen et al.",
    "year": 2026,
@@ -103,6 +112,24 @@
    "category": "hci",
    "arxiv": "2610.09155",
    "date": "2026-10-06"
+  },
+  {
+   "title": "DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models",
+   "authors": "Patrick Kwon et al.",
+   "year": 2026,
+   "venue": "CVPR",
+   "category": "generation",
+   "arxiv": "2512.01686",
+   "paper": "https://doi.org/10.1109/cvpr54509.2026.03430"
+  },
+  {
+   "title": "ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts",
+   "authors": "Sizhe Cheng et al.",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "text",
+   "arxiv": "2612.40830",
+   "date": "2026-12-24"
   },
   {
    "title": "Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding",
@@ -175,6 +202,15 @@
    "category": "generation",
    "paper": "https://doi.org/10.1145/3772363.3798758",
    "arxiv": "2603.16359"
+  },
+  {
+   "title": "PanelPatch: Editing Manga Layouts through Dialogue",
+   "authors": "Jiaming Liu et al.",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "restoration",
+   "arxiv": "2612.36238",
+   "date": "2026-12-22"
   },
   {
    "title": "Re:Cognize -- A Framework For Open-Set Comic Character Re-Identification",
@@ -1142,7 +1178,7 @@
   "meta": {
    "repo": "https://github.com/eternal-f1ame/awesome-comics-ai",
    "site_url": "https://sochastic.me/awesome-comics-ai/",
-   "updated": "2026-12-16"
+   "updated": "2027-01-01"
   },
   "tools": [
    {
@@ -1256,6 +1292,22 @@
   }
  ],
  "news": [
+  {
+   "kind": "industry",
+   "title": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24",
+   "note": "Sodalive to also produce AI adaptations of other titles such as The Legendary Hero Is an Academy Honors Student, What Happens if a Driver Is Unmarried, more.",
+   "source": "Anime News Network",
+   "date": "2026-12-22",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050"
+  },
+  {
+   "kind": "industry",
+   "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+   "note": "Beta version of service launched on December 9 // Kadokawa announced on Saturday that it is partnering with AI development company Mantra to create an AI-powered...",
+   "source": "Anime News Network",
+   "date": "2026-12-21",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101"
+  },
   {
    "kind": "industry",
    "title": "WEBTOON Entertainment’s NAVER WEBTOON AI Recommendation Research Selected for ACM RecSYS 2026, Alongside Research from Netflix, Amazon, and Spotify",

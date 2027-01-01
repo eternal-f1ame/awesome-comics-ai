@@ -297,6 +297,13 @@
   category: datasets
   paper: https://doi.org/10.1109/mmul.2020.2987895
   arxiv: '2005.04425'
+- title: 'DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models'
+  authors: Patrick Kwon et al.
+  year: 2026
+  venue: CVPR
+  category: generation
+  arxiv: '2512.01686'
+  paper: https://doi.org/10.1109/cvpr54509.2026.03430
 - title: 'MangaFlow: An End-to-End Agentic Framework for Controllable Story to Manga Generation'
   authors: Muyao Wang et al.
   year: 2026
@@ -449,6 +456,13 @@
   category: probe
   paper: https://doi.org/10.1109/tifs.2026.3734766
   arxiv: '2510.15068'
+- title: 'PanelPatch: Editing Manga Layouts through Dialogue'
+  authors: Jiaming Liu et al.
+  year: 2026
+  venue: arXiv
+  category: restoration
+  arxiv: '2612.36238'
+  date: '2026-12-22'
 - title: Comic Image Inpainting via Distance Transform
   authors: Naoki Ono et al.
   year: 2021
@@ -615,6 +629,13 @@
   category: surveys
   paper: https://doi.org/10.3390/jimaging4070087
   arxiv: '1804.05490'
+- title: 'ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts'
+  authors: Sizhe Cheng et al.
+  year: 2026
+  venue: arXiv
+  category: text
+  arxiv: '2612.40830'
+  date: '2026-12-24'
 - title: A Comprehensive Gold Standard and Benchmark for Comics Text Detection and Recognition
   authors: Gürkan Soykan et al.
   year: 2024
@@ -694,6 +715,13 @@
   venue: EACL
   category: vlm
   paper: https://doi.org/10.18653/v1/2026.eacl-long.205
+- title: 'Cloze-Minded: Comics Beyond the Gutter'
+  authors: Ioannis Siglidis
+  year: 2026
+  venue: arXiv
+  category: vlm
+  arxiv: '2612.41540'
+  date: '2026-12-24'
 - title: 'Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding'
   authors: Yingxuan Li et al.
   year: 2026

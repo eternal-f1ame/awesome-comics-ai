@@ -5,6 +5,18 @@
 # Fields: kind (industry | research | sponsored), title, note (one sentence), source (who published it), date (YYYY-MM-DD),
 # url (https). A sponsored item also names its sponsor and is shown first, marked "Sponsored". build.py checks every field.
 - kind: industry
+  title: AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24
+  note: Sodalive to also produce AI adaptations of other titles such as The Legendary Hero Is an Academy Honors Student, What Happens if a Driver Is Unmarried, more.
+  source: Anime News Network
+  date: '2026-12-22'
+  url: https://www.animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050
+- kind: industry
+  title: Kadokawa Partners with Mantra for Manga AI Translation Tool
+  note: Beta version of service launched on December 9 // Kadokawa announced on Saturday that it is partnering with AI development company Mantra to create an AI-powered...
+  source: Anime News Network
+  date: '2026-12-21'
+  url: https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101
+- kind: industry
   title: WEBTOON Entertainment’s NAVER WEBTOON AI Recommendation Research Selected for ACM RecSYS 2026, Alongside Research from Netflix, Amazon, and Spotify
   note: In-house recommendation model helped more readers find and stay with series they love, lifting content clicks 16.2% and paid-episode reach 13.4% in a month-long live test, and now powers personalized
     recommendations in…

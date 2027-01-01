@@ -2,22 +2,22 @@
 
 A curated, maintained map of research on comics in computer vision, language and graphics: manga, manhwa, manhua, webtoons, bandes dessinées, comic strips, graphic novels and single-panel cartoons. It covers how models read, search, translate, describe, create and reason about them, and the datasets, benchmarks and tools behind that work. It lists work from top venues and their workshops, the datasets the field builds on, and the newest preprints ([inclusion rule](#inclusion-rule)).
 
-**119 papers** in 17 sections, 30 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
+**123 papers** in 17 sections, 34 of them from 2025–2026. Every entry is checked against arXiv, Crossref or the venue's own pages, and the list updates itself every two weeks ([how the list stays current](#how-the-list-stays-current)). Browse and search it on the [site](https://sochastic.me/awesome-comics-ai/).
 
 ## Contents
 
 - [Surveys and overviews](#surveys-and-overviews) (3)
 - [Datasets](#datasets) (10)
-- [Understanding and reasoning](#understanding-and-reasoning) (18)
+- [Understanding and reasoning](#understanding-and-reasoning) (19)
 - [Page and panel analysis](#page-and-panel-analysis) (14)
-- [Text, balloons and speakers](#text-balloons-and-speakers) (9)
+- [Text, balloons and speakers](#text-balloons-and-speakers) (10)
 - [Character identification](#character-identification) (4)
 - [Retrieval and recommendation](#retrieval-and-recommendation) (5)
 - [Translation and localization](#translation-and-localization) (1)
 - [Accessibility](#accessibility) (1)
-- [Comic and manga generation](#comic-and-manga-generation) (10)
+- [Comic and manga generation](#comic-and-manga-generation) (11)
 - [Colorization, screentones and line art](#colorization-screentones-and-line-art) (14)
-- [Restoration, vectorization and editing](#restoration-vectorization-and-editing) (5)
+- [Restoration, vectorization and editing](#restoration-vectorization-and-editing) (6)
 - [Animation, sound and motion comics](#animation-sound-and-motion-comics) (5)
 - [Comics as a probe for models](#comics-as-a-probe-for-models) (1)
 - [Computational comics studies](#computational-comics-studies) (4)
@@ -64,6 +64,7 @@ Reading comics with vision-language models and multimodal transformers, includin
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
 | 2026 | EACL | CHROMIC: Chronological Reasoning Across Multi-Panel Comics | [paper](https://doi.org/10.18653/v1/2026.eacl-long.205) |
+| 2026 | arXiv | Cloze-Minded: Comics Beyond the Gutter | [arXiv](https://arxiv.org/abs/2612.41540) |
 | 2026 | arXiv | Manga Page Parser: Comprehensive Visual Parsing through Local Story Understanding | [arXiv](https://arxiv.org/abs/2611.34006) |
 | 2026 | Findings of EACL | MangaVQA and MangaLMM: A Benchmark and Specialized Model for Multimodal Manga Understanding | [paper](https://doi.org/10.18653/v1/2026.findings-eacl.284) · [arXiv](https://arxiv.org/abs/2505.20298) |
 | 2026 | Findings of EMNLP | ManGo: Manga Active Narrative Grounding Optimization | [paper](https://doi.org/10.18653/2026.findings-emnlp.753) · [arXiv](https://arxiv.org/abs/2608.29865) |
@@ -109,6 +110,7 @@ Text detection and recognition, speech balloons, onomatopoeia, speaker attributi
 
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
+| 2026 | arXiv | ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts | [arXiv](https://arxiv.org/abs/2612.40830) |
 | 2024 | ICDAR Workshops | A Comprehensive Gold Standard and Benchmark for Comics Text Detection and Recognition | [paper](https://doi.org/10.1007/978-3-031-70645-5_12) · [arXiv](https://arxiv.org/abs/2212.14674) · [code](https://github.com/gurkansoykan/comic-text-detection-benchmark) |
 | 2024 | ICME | Manga109Dialog: A Large-scale Dialogue Dataset for Comics Speaker Detection | [paper](https://doi.org/10.1109/icme57554.2024.10687709) · [arXiv](https://arxiv.org/abs/2306.17469) · [code](https://github.com/manga109/public-annotations) |
 | 2024 | ICDAR Workshops | Spatially Augmented Speech Bubble to Character Association via Comic Multi-task Learning | [paper](https://doi.org/10.1007/978-3-031-70645-5_15) · [code](https://github.com/gsoykan/spatially_augmented_comic_mtl) |
@@ -164,6 +166,7 @@ Creating comics from stories, scripts, photographs or videos, with layout, chara
 
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
+| 2026 | CVPR | DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models | [paper](https://doi.org/10.1109/cvpr54509.2026.03430) · [arXiv](https://arxiv.org/abs/2512.01686) |
 | 2026 | EMNLP | MangaFlow: An End-to-End Agentic Framework for Controllable Story to Manga Generation | [paper](https://doi.org/10.18653/2026.emnlp-main.263) · [arXiv](https://arxiv.org/abs/2605.28173) |
 | 2026 | CHI EA | One Kiss: Emojis as Agents of Genre Flux in Generative Comics | [paper](https://doi.org/10.1145/3772363.3798758) · [arXiv](https://arxiv.org/abs/2603.16359) |
 | 2025 | CVPR | DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation | [paper](https://doi.org/10.1109/cvpr52734.2025.02671) · [arXiv](https://arxiv.org/abs/2412.07589) |
@@ -202,6 +205,7 @@ Inpainting, super-resolution, dewarping, vectorization, retargeting and editing 
 
 | Year | Venue | Title | Links |
 |:---:|:---|:---|:---|
+| 2026 | arXiv | PanelPatch: Editing Manga Layouts through Dialogue | [arXiv](https://arxiv.org/abs/2612.36238) |
 | 2021 | SIGGRAPH Asia | Comic Image Inpainting via Distance Transform | [paper](https://doi.org/10.1145/3478512.3488607) |
 | 2021 | CVPR | Exploiting Aliasing for Manga Restoration | [paper](https://doi.org/10.1109/cvpr46437.2021.01320) · [arXiv](https://arxiv.org/abs/2105.06830) · [code](https://github.com/msxie92/MangaRestoration) |
 | 2021 | ACM TOG | Seamless Manga Inpainting with Semantics Awareness | [paper](https://doi.org/10.1145/3450626.3459822) |
